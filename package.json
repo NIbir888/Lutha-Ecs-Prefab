@@ -1,0 +1,11 @@
+{
+  "name": "com.vex.luthaecsprefab",
+  "version": "1.0.0",
+  "displayName": "Lutha Ecs Prefab",
+  "description": "Lutha (Base Player) Variant prefab for ECS scenes.",
+  "unity": "6000.0",
+  "author": {
+    "name": "VEX"
+  },
+  "license": "UNLICENSED"
+}
